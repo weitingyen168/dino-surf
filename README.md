@@ -2,6 +2,8 @@
 
 The Chrome Dino desert has flooded. You don't control the dino — you control the water.
 
+**[Play it in your browser on itch.io](https://weitingyen168.itch.io/dino-surf)** (made for the Tri10Ware jam).
+
 ## Getting started
 
 1. Install **Godot 4.7.2** (standard build, not .NET — C# can't export to web).
